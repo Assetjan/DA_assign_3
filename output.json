@@ -1,0 +1,95 @@
+{
+  "results" : [ {
+    "prim" : {
+      "executionTimeMs" : 1.958917,
+      "mstEdges" : [ {
+        "from" : "A",
+        "to" : "C",
+        "weight" : 3.0
+      }, {
+        "from" : "C",
+        "to" : "B",
+        "weight" : 2.0
+      }, {
+        "from" : "B",
+        "to" : "D",
+        "weight" : 5.0
+      }, {
+        "from" : "D",
+        "to" : "E",
+        "weight" : 6.0
+      } ],
+      "totalCost" : 16.0,
+      "operationsCount" : 12
+    },
+    "kruskal" : {
+      "executionTimeMs" : 0.325625,
+      "mstEdges" : [ {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2.0
+      }, {
+        "from" : "A",
+        "to" : "C",
+        "weight" : 3.0
+      }, {
+        "from" : "B",
+        "to" : "D",
+        "weight" : 5.0
+      }, {
+        "from" : "D",
+        "to" : "E",
+        "weight" : 6.0
+      } ],
+      "totalCost" : 16.0,
+      "operationsCount" : 30
+    },
+    "graphId" : 1,
+    "inputStats" : {
+      "vertices" : 5,
+      "edges" : 7
+    }
+  }, {
+    "prim" : {
+      "executionTimeMs" : 0.01125,
+      "mstEdges" : [ {
+        "from" : "A",
+        "to" : "B",
+        "weight" : 1.0
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2.0
+      }, {
+        "from" : "C",
+        "to" : "D",
+        "weight" : 3.0
+      } ],
+      "totalCost" : 6.0,
+      "operationsCount" : 8
+    },
+    "kruskal" : {
+      "executionTimeMs" : 0.008125,
+      "mstEdges" : [ {
+        "from" : "A",
+        "to" : "B",
+        "weight" : 1.0
+      }, {
+        "from" : "B",
+        "to" : "C",
+        "weight" : 2.0
+      }, {
+        "from" : "C",
+        "to" : "D",
+        "weight" : 3.0
+      } ],
+      "totalCost" : 6.0,
+      "operationsCount" : 19
+    },
+    "graphId" : 2,
+    "inputStats" : {
+      "vertices" : 4,
+      "edges" : 5
+    }
+  } ]
+}
